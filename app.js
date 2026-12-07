@@ -1,2 +1,3 @@
 console.log("here comes trouble");
-alert 
+alert
+console.log("change 1");
