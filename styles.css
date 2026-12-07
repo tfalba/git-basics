@@ -1,6 +1,7 @@
 body {
   color: blue;
   background-color: coral;
+  font-size: small;
   font-size: large;
   display: flex;
   justify-content: flex-start;
